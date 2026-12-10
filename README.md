@@ -68,9 +68,15 @@ Random Forest performed best overall, followed closely by the Single Layer Perce
 
 One of the main challenges during the project was preparing the data correctly before training the models. Comparing different models also helped us understand how their performance can vary when working with the same dataset.
 
+
 ## Documentation
 
+The full project report includes our methodology, model comparison, results and exploratory data analysis.
+
+[View the project report (PDF)](project-report.pdf)
+
 This repository contains the results and documentation from our original university project. We no longer have access to the original modelling workspace.
+
 
 ## Authors
 
